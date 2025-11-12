@@ -255,7 +255,8 @@ body {
 #product1 .pro:hover {
     box-shadow: 12px 12px 3px rgba(9, 8, 40, 0.1);
     border-radius: 0;
-    transform: scale(1.1, 1.1);
+    transform: scale(1.04, 1.03);
+    transition: 0.1s ease-in;
 }
 
 #product1 .pro img {
