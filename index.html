@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YourShopy | E-commerce product catalog</title>
+    <!--font awesome website link used....so that we can use icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 15  33  43  71  259  271 -->
+    
+    <nav class="navbar">
+        <a href="#"><img  width="150px"src="img/logo.png" class="logo" alt="logo"></a>
+
+        <div>
+            <ul id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="user.html"><i id="user" class="fa-solid fa-user"></i></a></li>
+                <li><a href="#"><i class="fa fa-shopping-cart" id="cart-icon"></i></a></li>
+                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+        </div>
+        <!--<div class="menu-toggle" id="menu-toggle">
+            <i class="fa fa-bars"></i>
+        </div>-->
+        <div id="mobile">
+            <i id="bar" class="fa fa-bars" style="cursor:pointer"></i>
+        </div>
+    </nav>
+
+    <div class="cart">
+    <h2 class="cart-title">Your Cart</h2>
+    <div class="cart-content">
+        <!--<div class="cart-box">
+            <img src="img/product-1/pro-1.jpg" class="cart-img">
+            <div class="cart-detail">
+                <h2 class="cart-product-title"> Casual Black Polo</h2>
+                <span class="cart-price">1099</span>
+                <div class="cart-quantity">
+                    <button id="decrement">-</button>
+                    <span class="number">1</span>
+                    <button id="increment">+</button>
+                </div>
+            </div>
+            <i class="fa-solid fa-trash"></i>
+        </div>-->
+    </div>
+    <div class="total">
+        <div class="total-title">Total</div>
+        <div class="total-price">0</div>
+    </div>
+    <button class="btn-buy"> Buy Now</button>
+    <i class="fa-solid fa-xmark" id="cart-close"></i>
+ </div>
+
+
+    <section id="below_nav"> <!--hero-->
+        
+        <h3>Want to have a vibe like this ?</h3>                 
+        <h1>Get a style to enhance your look</h1>
+        <h1>With US !</h1>
+        <h2>On all products</h2><br>
+        <p>Save more with coupons & up to 70% off !</p><br>
+        <button><a href="shop.html">Shop Now ></a></button>
+
+    </section>
+
+    <section id="feature" class="section-p1">
+        <!-- 1 -->
+        <div class="fe-box">
+            <img src="img/feature/fe_01.jpeg" alt="">
+            <h4>Free Shipping</h4>
+        </div>
+        <!-- 2 -->
+        <div class="fe-box">
+            <img src="img/feature/fe_02.jpg" alt="">
+            <h4>Online Orders</h4>
+        </div>
+        <!-- 3 -->
+        <div class="fe-box">
+            <img src="img/feature/fe_03.jpg" alt="">
+            <h4>Save Money </h4>
+        </div>
+         <!-- 4 -->
+        <div class="fe-box">
+            <img src="img/feature/fe_04.jpg" alt="">
+            <h4>Happy sell</h4>
+        </div>
+        <!-- 5 -->
+        <div class="fe-box">
+            <img src="img/feature/fe_05.jpg" alt="">
+            <h4>24/7 Support</h4>
+        </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h1 style="font-size:40px">Our Products</h1>
+        <p style="text-decoration: underline;  letter-spacing: 2px;">EXCLUSIVE COLLECTION FOR WINTERS</p>
+        <div class="product-container">
+            <!-- pro 1 -->
+            <div class="pro">
+                <img src="img/product-1/pro-1.jpg" alt="">
+                <div class="descrip">
+                    <span>Alan Jones Clothing</span>
+                    <h3>Men's Solid Zipper Hooded Sweatshirt</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>1099</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 2 -->
+            <div class="pro">
+                <img src="img/product-1/pro-2.jpeg" alt="">
+                <div class="descrip">
+                    <span>2 Pc Collection</span>
+                    <h3>Casual Wear Solid Crop Zipper Jacket Hooded Neck</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>799</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 3 -->
+            <div class="pro">
+                <img src="img/product-1/pro-3.jpeg" alt="">
+                <div class="descrip">
+                    <span>Boldfit</span>
+                    <h3>Hoodies for Women Hodded Sweater/Sweatshirt</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>659</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 4 -->
+            <div class="pro">
+                <img src="img/product-1/pro-4.jpeg" alt="">
+                <div class="descrip">
+                    <span>Lymio</span>
+                    <h3>Hoddie || Sweatshirt for Unisex || Unisex Hoddie</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>890</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 5 -->
+             <div class="pro">
+                <img src="img/product-1/pro-5.jpeg" alt="">
+                <div class="descrip">
+                    <span>DENIMHOLIC</span>
+                    <h3>Men's Cotton Full Sleeve Collar Polo Sweater</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>1599</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 6 -->
+             <div class="pro">
+                <img src="img/product-1/pro-6.jpeg" alt="">
+                <div class="descrip">
+                    <span>VENATORIA</span>
+                    <h3>V Neck Wool Fullsleeve Pullover Sweaters</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>999</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 7 -->
+             <div class="pro">
+                <img src="img/product-1/pro-7.jpeg" alt="">
+                <div class="descrip">
+                    <span>FEVERFEW</span>
+                    <h3>Stylish Vneck Sweater | Women's Knitted Sweater</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>699</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 8 -->
+             <div class="pro">
+                <img src="img/product-1/pro-8.jpeg" alt="">
+                <div class="descrip">
+                    <span>EAGLESTAR</span>
+                    <h3>Men's Polyester Standard Length Bomber Jacket</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>799</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 9 -->
+             <div class="pro">
+                <img src="img/product-1/pro-9.jpg" alt="">
+                <div class="descrip">
+                    <span>FEVERFEW</span>
+                    <h3>Trendy Women V Neck Knitted Sweater</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>850</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 10 -->
+             <div class="pro">
+                <img src="img/product-1/pro-10.jpg" alt="">
+                <div class="descrip">
+                    <span>Q-RIUS</span>
+                    <h3>Women's Wide Leg High Waisted Baggy Lounge Sweat Pants</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>599</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section id="banner">
+        <div class="video-bg">
+           <video autoplay loop muted playsinline>
+                <source src="img/video-banner-final.mp4" type="video/mp4">
+           </video>
+        </div>
+        <br>
+        <div class="content">
+            <button><a href="shop.html">Explore more ></a></button>
+        </div>
+    </section>
+
+    <section id="txt-banner1" class="section-p1">
+       <div class="banner-box1">
+        <h4>Upcoming deals</h4>
+        <h2>BUY 1 GET 1 FREE</h2>
+        <span>On the winter collection at yourshopy</span>
+        <button class="white">Learn More</button>
+       </div>
+
+       <div class="banner-box2">
+        <h4>Limited Stock</h4>
+        <h2>Upto 70% OFF !</h2>
+        <span>For Men/Women winter collection at yourshopy</span>
+        <button class="white">Learn More</button>
+       </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <div class="product-container">
+           <!-- pro 1 -->
+             <div class="pro">
+                <img src="img/product-1/fot-1.jpg" alt="">
+                <div class="descrip">
+                    <span>FEVERFEW</span>
+                    <h3>Trendy Women slippers | shoes| sandals</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>699</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+               <!-- pro 2 -->
+            <div class="pro">
+                <img src="img/product-1/pro-12.jpg" alt="">
+                <div class="descrip">
+                    <span>semapel studim </span>
+                    <h3>Women's long coat aesthetic for win</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>1999</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 3 -->
+            <div class="pro">
+                <img src="img/product-1/pro-19.jpg" alt="">
+                <div class="descrip">
+                    <span>Alan Brother janes</span>
+                    <h3>Men's checked print | winter sweater</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>799</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 4 -->
+             <div class="pro">
+                <img src="img/product-1/fot-4.jpg" alt="">
+                <div class="descrip">
+                    <span>FEVERFEW</span>
+                    <h3>Trendy Women slippers | shoes| sandals</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>799</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+
+            <!-- pro 5 -->
+             <div class="pro">
+                <img src="img/product-1/fot-7.jpg" alt="">
+                <div class="descrip">
+                    <span>Men's clamp</span>
+                    <h3>Trendy men slippers | shoes| crocs</h3>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                        <i style="color:rgb(159, 156, 156)" class="fas fa-star"></i>
+                    </div>
+                    <h4><i class="fa-solid fa-indian-rupee-sign"></i>399</h4>
+                </div>
+                <button><i class="fa-solid fa-heart"> </i></a></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="txt-banner2">
+       <div class="banner1">
+        <h3>Amazing Jwellery Collection</h3>
+        <h1>Latest designs at Yourshopy</h1>
+       </div>
+
+       <div class="banner2">
+        <h3>New Collection</h3>
+        <h1>Fashion in your hands</h1>
+       </div>
+
+       <div class="banner3">
+        <h3>Get Latest design Footwears</h3>
+        <h1>Starting price from 799 only</h1>
+       </div>
+    </section>
+    
+    <br><br>
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong>APS COL 62 Street Road, Dehi, India</p>
+            <p><strong>Phone: </strong> +91 2343 687 / +91 6787 375</p>
+            <p><strong>Hours: </strong>10:00am - 06:00pm , Mon - Fri</p>
+
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fa-brands fa-square-facebook"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                    <i class="fa-brands fa-square-pinterest"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact details</a>
+            <a href="#">Settings</a>
+        </div>
+
+        <div class="col">
+            <h4>Profile</h4>
+            <a href="#">Sign In</a>
+            <a href="#">Your Wishlist</a>
+            <a href="#">View Cart</a>
+            <a href="#">Orders</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>App information</h4>
+            <p>Download from App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay-img/pay1-apple.png" alt="">
+                <img src="img/pay-img/pay2-playstore.png" alt="">
+            </div>
+            <p>Secured & Protected Payement Assurance</p>
+            <div class="gateways">
+                <img src="img/pay-img/pay-gateways.png" alt="">
+            </div>
+        </div>
+    </footer>
+    <div class="copyright">
+            <p>&copy 2025, intect etc - e-commerce template</p>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
